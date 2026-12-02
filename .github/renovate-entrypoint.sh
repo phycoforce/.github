@@ -12,7 +12,7 @@ npm -v
 # generate). Without this, a values.yaml bump in a Renovate PR leaves the chart
 # docs stale and the Helm Lint (helm-docs-check) job fails.
 # renovate: datasource=github-releases depName=norwoodj/helm-docs
-HELM_DOCS_VERSION=1.14.2
+HELM_DOCS_VERSION=1.15.1
 # renovate: datasource=github-releases depName=dadav/helm-schema
 HELM_SCHEMA_VERSION=0.23.4
 
